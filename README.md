@@ -1,0 +1,2 @@
+# Multiplayer Netcode Simulation
+Multiplayer Netcode Simulation is a Unity project demonstrating frame-based deterministic multiplayer using Unity Netcode for GameObjects (NGO) combined with Photon Voice for real-time communication. The project focuses on combat gameplay mechanics, including unique abilities such as time-stop, while ensuring synchronized player spawning into a single shared scene.  This repo serves as a technical foundation for developers exploring scalable multiplayer architectures, deterministic simulation, and integrated voice chat in Unity.
